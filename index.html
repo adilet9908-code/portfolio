@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Адилет — Жеке Портфолио</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <a href="#home" class="logo">
+                <span class="logo-accent">&lt;</span>Адилет<span class="logo-accent">/&gt;</span>
+            </a>
+            <nav class="nav">
+                <a href="#home" class="nav-link active" data-section="home">Басты бет</a>
+                <a href="#about" class="nav-link" data-section="about">Мен туралы</a>
+                <a href="#projects" class="nav-link" data-section="projects">Жобаларым</a>
+                <a href="#contact" class="nav-link" data-section="contact">Байланыс</a>
+            </nav>
+            <button class="menu-toggle" aria-label="Menu"></button>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero section active-section">
+            <div class="container">
+                <h1 class="hero-title animate-fade-in-up">Сәлем! Мен — <span class="accent-text">Адилет</span>.</h1>
+                <p class="hero-subtitle animate-fade-in-up delay-2">Веб-әзірлеушімін. Жаңашыл және функционалды жобалар жасаймын.</p>
+                <a href="#projects" class="btn btn-primary animate-fade-in-up delay-4">Жобаларымды көру ✨</a>
+            </div>
+        </section>
+
+        <section id="about" class="about section">
+            <div class="container">
+                <h2 class="section-title animate-on-scroll">Мен туралы</h2>
+                <div class="about-content">
+                    <div class="about-image animate-on-scroll slide-left">
+                        <img src="https://sun9-54.userapi.com/s/v1/ig2/X6aPgF5R83yMAHbG19NPfaT9GQCX9MccFiVsrdVHqTc8GjtVvHGaJramv3l_ZPZEtYfPvALDdYPQwmygWRQJRJtY.jpg?quality=96&as=32x43,48x64,72x96,108x144,160x213,240x320,360x480,480x640,540x720,640x853,720x960,960x1280&from=bu&cs=960x0" alt="[Атың] фотосы">
+                    </div>
+                    <div class="about-text animate-on-scroll slide-right">
+                        <p>
+                            Мен арнайы пән оқытушысымын. 2020 жылдан бері веб-әзірлеу саласында жұмыс істеймін. 
+                            Менің негізгі дағдыларым **HTML, CSS (SCSS), JavaScript** және заманауи фреймворктар **(React/Vue/Angular)**. 
+                        </p>
+                        <p>
+                            Мен әдемі, жылдам және қолдануға оңай интерфейстер жасауға құмармын. 
+                            Әрбір жобада функционалдық пен эстетиканың теңдігін сақтауға тырысамын. 
+                            Менің мақсатым — клиенттердің қажеттіліктеріне сай келетін үздік цифрлық тәжірибелерді ұсыну.
+                        </p>
+                        <ul class="skills-list">
+                            <li>HTML5 & CSS3</li>
+                            <li>JavaScript (ES6+)</li>
+                            <li>Node.js & Express</li>
+                            <li>UI/UX Design</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects section">
+            <div class="container">
+                <h2 class="section-title animate-on-scroll">Таңдаулы жобаларым</h2>
+                <div class="projects-grid">
+                    <div class="project-card animate-on-scroll slide-up">
+                        <img src="https://img.freepik.com/free-photo/3d-rendering-graduation-cap-magnifying-glass-bulb-with-books-realistic-3d-shapes-education-online-concept_460848-12233.jpg?semt=ais_hybrid&w=740&q=80" alt="Жоба 1 суреті" class="project-image">
+                        <h3 class="card-title">EduCation</h3>
+                        <p class="card-description">Заманауи дизайн мен жылдам жұмыс істеуді қамтамасыз ететін электронды коммерция платформасы.</p>
+                        <div class="card-tech">
+                            <span class="tech-pill">React</span>
+                            <span class="tech-pill">Node.js</span>
+                            <span class="tech-pill">MongoDB</span>
+                        </div>
+                        <a href="#" target="_blank" class="card-link">Көру →</a>
+                    </div>
+                    <div class="project-card animate-on-scroll slide-up delay-1">
+                        <img src="https://media.istockphoto.com/id/1439425791/ru/%D1%84%D0%BE%D1%82%D0%BE/%D1%86%D0%B8%D1%84%D1%80%D0%BE%D0%B2%D1%8B%D0%B5-%D1%82%D0%B5%D1%85%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B8-%D0%BA%D0%BE%D0%BD%D1%86%D0%B5%D0%BF%D1%86%D0%B8%D1%8F-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B8-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%BD%D0%BE%D0%B3%D0%BE-%D0%BE%D0%B1%D0%B5%D1%81%D0%BF%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%81%D1%82-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F.jpg?s=612x612&w=0&k=20&c=s7QxmQjKlZ6VqaVwLPLRAgFzwbNrlvHMSCMOuYNPLtY=" alt="Жоба 2 суреті" class="project-image">
+                        <h3 class="card-title">Бағдарламалық Құрал</h3>
+                        <p class="card-description">Кішігірім бизнеске арналған интуитивті және толыққанды басқару жүйесі.</p>
+                        <div class="card-tech">
+                            <span class="tech-pill">Vue.js</span>
+                            <span class="tech-pill">Express</span>
+                            <span class="tech-pill">SCSS</span>
+                        </div>
+                        <a href="#" target="_blank" class="card-link">Көру →</a>
+                    </div>
+                    <div class="project-card animate-on-scroll slide-up delay-2">
+                        <img src="https://d2qt3hjxf3fk7j.cloudfront.net/wp-content/uploads/2023/06/20192554/UX-UI.png" alt="Жоба 3 суреті" class="project-image">
+                        <h3 class="card-title">UX/UI Зерттеу</h3>
+                        <p class="card-description">Мобильді қосымша үшін жан-жақты UX зерттеу және прототип жасау.</p>
+                        <div class="card-tech">
+                            <span class="tech-pill">Figma</span>
+                            <span class="tech-pill">Prototyping</span>
+                            <span class="tech-pill">Testing</span>
+                        </div>
+                        <a href="#" target="_blank" class="card-link">Көру →</a>
+                    </div>
+                    <div class="project-card animate-on-scroll slide-up delay-3">
+                        <img src="https://workspace.ru/upload/iblock/e7c/Web_Design_Vancouver_BC.png" alt="Жоба 4 суреті" class="project-image">
+                        <h3 class="card-title">Корпоративтік Сайт</h3>
+                        <p class="card-description">Компанияның брендін нығайтатын жоғары жылдамдықты, бейімделгіш веб-сайт.</p>
+                        <div class="card-tech">
+                            <span class="tech-pill">HTML</span>
+                            <span class="tech-pill">CSS</span>
+                            <span class="tech-pill">Vanilla JS</span>
+                        </div>
+                        <a href="#" target="_blank" class="card-link">Көру →</a>
+                    </div>
+                    </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact section">
+            <div class="container">
+                <h2 class="section-title animate-on-scroll">Хабарласу</h2>
+                <form class="contact-form animate-on-scroll slide-up">
+                    <div class="form-group">
+                        <label for="name">Атыңыз</label>
+                        <input type="text" id="name" name="name" required placeholder="Есіміңізді енгізіңіз">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required placeholder="Электронды поштаңызды енгізіңіз">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Хабарлама</label>
+                        <textarea id="message" name="message" rows="5" required placeholder="Хабарламаңызды жазыңыз"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-submit">Жіберу</button>
+                    <p class="form-message success-message">Хабарламаңыз сәтті жіберілді! (Нақты интеграция үшін серверлік код қажет)</p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p class="copyright">
+                &copy; 2025. Adilet. Барлық құқықтар қорғалған.
+            </p>
+            <div class="social-links">
+                <a href="https://github.com/[yourusername]" target="_blank" aria-label="GitHub"><span class="social-icon">🐙</span></a>
+                <a href="https://linkedin.com/in/[yourusername]" target="_blank" aria-label="LinkedIn"><span class="social-icon">💼</span></a>
+                <a href="mailto:adilet9908@gmail.com" aria-label="Email"><span class="social-icon">✉️</span></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
